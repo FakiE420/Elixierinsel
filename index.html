@@ -132,13 +132,14 @@ button.it:active{transform:translateY(2px)}.it.act{box-shadow:inset 0 0 0 3px #3
 .tl svg{width:84%;height:84%;margin:8%}.tl.c{background:#8c9a7c;box-shadow:0 4px 0 #66735a}.tl.c svg{opacity:.55}
 .tray{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;width:100%;max-width:420px;background:#17492c;border-radius:16px;padding:7px;margin-top:10px}
 .tray div{aspect-ratio:1;border-radius:22%;background:#ffffff1c}.tray .f{background:#fffaf0}.tray svg{width:84%;height:84%;margin:8%}
-canvas{max-width:100%;max-height:100%;touch-action:none}
+canvas{flex:none;touch-action:none}
 .mg{display:grid;gap:3px;margin:auto}
 .mg>*{border-radius:7px;display:grid;place-items:center;font-weight:800;width:100%;height:100%}
 .mg .n{background:#fff}.mg .s{background:#ffd9a0}.mg .b{background:#ffe98a;box-shadow:inset 0 0 0 2px #d6a400}.mg .sel{background:#ffc400;box-shadow:inset 0 0 0 3px var(--ink)}
 .mg .ok{background:#9fe0a0}.mg .er{background:#ffb1a6}
 .pool{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin-top:10px}
-.pool button{width:46px;height:44px;border-radius:12px;background:#fff;box-shadow:0 3px 0 #b9ab7f;font-size:19px}.pool button:disabled{opacity:.25;box-shadow:none}
+.pool button{width:46px;height:44px;border-radius:12px;background:#fff;box-shadow:0 3px 0 #b9ab7f;font-size:19px}.pool button{position:relative}.mal{position:absolute;right:-4px;top:-5px;min-width:19px;height:19px;border-radius:10px;background:var(--ink);color:#fff;font-size:12px;line-height:19px;padding:0 4px}
+.pool button:disabled{opacity:.25;box-shadow:none}
 .mg .z{background:#ffc98a}
 .kork{position:absolute;left:50%;top:-7%;width:46%;aspect-ratio:1;transform:translateX(-50%);border-radius:7px 7px 12px 12px;background:#c98a4b;box-shadow:inset -5px 0 0 #a56b32,0 2px 4px #0005;color:#fff;display:grid;place-items:center;font-size:17px;text-shadow:0 1px 2px #0008}
 .farbr{position:absolute;left:3%;right:3%;bottom:5%;top:24%;border:4px solid;border-top:0;border-radius:0 0 22px 22px;pointer-events:none}.farbr i{position:absolute;left:50%;top:-16px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%);border:2px solid #fff}
@@ -179,6 +180,7 @@ textarea{width:100%;font:600 16px/1.3 ui-monospace,monospace;border:2px solid #d
 #board{grid-column:1;grid-row:2;max-width:none;flex-direction:row;gap:18px;padding:2px 12px 10px}#tools .dot{left:auto;right:4px;top:-4px}#tools{width:136px;justify-self:center;grid-column:2;grid-row:2;flex-direction:column;justify-content:center;gap:6px;padding:4px 12px 8px}#tools button{flex:0 1 52px;min-height:40px;width:112px;grid-auto-flow:column;gap:6px;padding:4px}
 .tray{grid-template-columns:repeat(2,44px);width:auto;margin:0}.pool{margin:0;width:210px;flex:none}.fls{width:auto;flex:none}.wl{width:220px;margin:0;gap:4px}.wl span{font-size:13px;padding:1px 7px}.top h2{font-size:20px}.hold{position:absolute;left:14px;bottom:4px;height:32px}.abd{height:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-height:760px) and (max-width:559px){#dlg{padding:10px}#big:not(.wob) svg{width:96px;height:auto}#big:not(.wob){height:auto}.finds{gap:7px}.finds .it{width:104px;padding:6px 4px;font-size:13px}.finds .it>svg{height:52px;width:auto;max-width:80px}}
 #home{background:var(--deep)}#home,#game{padding-top:env(safe-area-inset-top,0px)}#game{padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
 </style></head><body>
 <div id="home"><div id="res"></div><div id="scr"><div id="isle"></div><div id="main"></div></div><nav id="nav"></nav></div>
@@ -189,6 +191,6 @@ textarea{width:100%;font:600 16px/1.3 ui-monospace,monospace;border:2px solid #d
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc7dc"/><stop offset="1" stop-color="#ffeec2"/></linearGradient>
 <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#35b8bd"/><stop offset="1" stop-color="#0f7f8c"/></linearGradient>
 </defs></svg>
-<script src="daten.js?v=ei-e24279d0b7"></script><script src="logic.js?v=ei-e24279d0b7"></script><script src="meta.js?v=ei-e24279d0b7"></script><script src="art.js?v=ei-e24279d0b7"></script><script src="app.js?v=ei-e24279d0b7"></script>
-<script>"serviceWorker"in navigator&&addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{})),navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{});</script>
+<script src="daten.js?v=ei-4a28039627"></script><script src="logic.js?v=ei-4a28039627"></script><script src="meta.js?v=ei-4a28039627"></script><script src="art.js?v=ei-4a28039627"></script><script src="app.js?v=ei-4a28039627"></script>
+<script>if("serviceWorker"in navigator){let e,t=0,a=!1,n=!!navigator.serviceWorker.controller;const los=()=>{a&&document.getElementById("game").hidden&&document.getElementById("dlg").hidden&&location.reload()};addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(t=>e=t,()=>{})),navigator.serviceWorker.addEventListener("controllerchange",()=>{n&&(a=!0,los()),n=!0}),addEventListener("hashchange",()=>setTimeout(los,0)),document.addEventListener("visibilitychange",()=>{document.hidden||(e&&Date.now()-t>36e5&&(t=Date.now(),e.update().catch(()=>{})),los())})}navigator.storage&&navigator.storage.persist&&navigator.storage.persist().catch(()=>{});</script>
 </body></html>
