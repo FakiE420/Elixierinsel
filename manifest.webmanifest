@@ -1,0 +1,30 @@
+{
+ "name": "Elixierinsel",
+ "short_name": "Elixierinsel",
+ "description": "Acht Knobelspiele mit je 2000 Leveln und eine Insel zum Ausbauen. Ohne Werbung, ohne Käufe.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0a5561",
+ "theme_color": "#0a5561",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
